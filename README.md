@@ -10,7 +10,7 @@
 
 ## Code Quality
 
-**ShellCheck:** ✅ PASSED | **Issues:** 0 | **Last updated:** 2026-12-06
+**ShellCheck:** ✅ PASSED | **Issues:** 0 | **Last updated:** 2026-12-13
 
 📄 [View Code Quality Report](docs/code-quality.md)
 
